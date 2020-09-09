@@ -21,6 +21,17 @@ or alternatively simply use the button numbers directly rather than the macro in
 
 -----
 
+### dwm does not recognise XF86 buttons for audio control
+
+You can add such keys by adding the following in your config.h:
+```c
+#include <X11/XF86keysym.h>
+```
+
+You may also want to consider using an external tool such as [sxhkd](https://github.com/baskerville/sxhkd) for such keybindings.
+
+-----
+
 ### Client window shrinks or expands unexpectedly when resizing using the mouse
 
 This can happen if you have changed the transformation matrix for your mouse using `xinput`, e.g.
